@@ -4,7 +4,6 @@ brew "mas"
 
 cask "amethyst"
 cask "google-chrome"
-cask "firefox"
 cask "visual-studio-code"
 cask "slack"
 cask "wezterm"

@@ -38,7 +38,7 @@ bootstrap
 bootstrap
 ```
 
-- **Install Common Bundle** - Chrome, Firefox, VSCode, Slack, etc.
+- **Install Common Bundle** - Chrome, VSCode, Slack, etc.
 - **Install Personal Bundle** - Personal tools
 - **Install Xcode Bundle** - Xcode tooling
 
